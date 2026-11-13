@@ -1,0 +1,12 @@
+===================================
+     PERSONAL INFORMATION
+===================================
+Name: John Doe
+Age: 25 (300 months old)
+City: New York
+Hobby: Reading
+
+Favorite Food: Rice
+Favorite Color: Blue
+===================================
+Thank you for using the program!
