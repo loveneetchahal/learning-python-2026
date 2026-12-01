@@ -1,0 +1,29 @@
+Enter number of students: 4
+
+=== STUDENT 1 ===
+Student name: Loveneet Singh
+Enter marks (0-100):
+Math: 87
+Science: 89
+English: 79
+
+=== STUDENT 2 ===
+Student name: Mandeep Kaur
+Enter marks (0-100):
+Math: 91
+Science: 94
+English: 96
+
+=== STUDENT 3 ===
+Student name: Ranjit Singh
+Enter marks (0-100):
+Math: 42
+Science: 40
+English: 41
+
+=== STUDENT 4 ===
+Student name: Gurjeet Kaur
+Enter marks (0-100):
+Math: 39
+Science: 45
+English: 55

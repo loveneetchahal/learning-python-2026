@@ -1,0 +1,21 @@
+==================================================
+            RESULTS SUMMARY
+==================================================
+Name                 |   Avg | Grade | Comment
+------------------------------------------------------------
+Loveneet Singh       |  85.0 |   B   | Very Good! You're doing well.
+Mandeep Kaur         |  93.7 |   A   | Excellent! Keep up the great work!
+Ranjit Singh         |  41.0 |   F   | Failed. Please seek help from teacher.
+Gurjeet Kaur         |  46.3 |   F   | Failed. Please seek help from teacher.
+
+==================================================
+          CLASS STATISTICS
+==================================================
+Total Students: 4
+Class Average: 66.5
+Highest Average: 93.7 (Mandeep Kaur)
+Lowest Average: 41.0 (Ranjit Singh)
+
+==================================================
+Thank you for using the Grade Calculator!
+==================================================
